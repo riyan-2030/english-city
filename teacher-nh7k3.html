@@ -1,5 +1,5 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>لوحة المعلمة · English City</title>
+<title>لوحة المعلمة · مدينة منصة مدرستي</title>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#23324a;--bg:#f2f8fc;--pink:#ff6fa3;--blue:#2a8bc9;--green:#34b27d;--muted:#5d6b80}
@@ -23,7 +23,7 @@ input,select{font:inherit;font-size:16px;padding:9px 14px;border-radius:14px;bor
 .msg{color:var(--muted);padding:20px;text-align:center}
 #login{max-width:420px;margin:40px auto}
 </style></head><body>
-<header class="band"><div class="wrap"><h1>لوحة المعلمة · <span dir="ltr">English City</span></h1><p>مدرسة ابتدائية خضير · إعداد المعلمة نبيه هادي خرمي · مديرة المدرسة حنان مكين</p></div></header>
+<header class="band"><div class="wrap"><h1>لوحة المعلمة · مدينة منصة مدرستي <span dir="ltr">English City</span></h1><p>مدرسة ابتدائية خضير · إعداد المعلمة نبيه هادي خرمي · مديرة المدرسة حنان مكين</p></div></header>
 <main class="band"><div class="wrap">
  <form class="card" id="login"><h2 style="margin:0 0 8px">الدخول للوحة</h2><label for="k" style="font-weight:700">كلمة المرور</label><div class="row"><input id="k" type="password" style="flex:1" autocomplete="current-password"><button class="btn">دخول</button></div><div id="le" style="color:#d64c82;font-weight:700;min-height:1.5em"></div></form>
  <section id="dash" hidden>
@@ -39,7 +39,7 @@ input,select{font:inherit;font-size:16px;padding:9px 14px;border-radius:14px;bor
 <script>
 {
 const ENDPOINT='https://script.google.com/macros/s/AKfycbwY7eSZp4wXr5eIzNMctKBxFUsqN9ZlGLW8z6ZX0SnZYzM-sNiyu-itprJvhoRfs5ZxqA/exec';
-const ST=[['letters','الحروف'],['numbers','الأرقام'],['colors','الألوان'],['animals','الحيوانات'],['greet','التحيات'],['family','العائلة']];
+const ST=[['login','الدخول'],['lessons','الدروس'],['homework','الواجبات'],['vclass','الفصل الافتراضي'],['library','المكتبة'],['quiz','الاختبارات']];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let rows=[],key='Nabiha2026',sortK='updated',sortD=-1;
